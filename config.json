@@ -1,0 +1,8 @@
+{
+  "DATA_CSV": "data/transactions.csv",
+  "DATA_JSON": "data/transactions.json",
+  "OUTPUT_FILE": "output/summary_audit.json",
+  "HOST": "127.0.0.1",
+  "PORT": 5000,
+  "MAX_RECORDS": 70000
+}
